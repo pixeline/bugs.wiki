@@ -1,3 +1,4 @@
 Welcome to the tinyissue wiki!
 
- * [nginx](nginx)
+ * [Permissions](wiki/permissions)
+ * [Server Setups](wiki/Server-Setups)
