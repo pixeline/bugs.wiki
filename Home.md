@@ -1,4 +1,4 @@
 Welcome to the tinyissue wiki!
 
- * [Permissions](wiki/permissions)
+ * [How to use user roles](wiki/How-to-use-user-roles)
  * [Server Setups](wiki/Server-Setups)
