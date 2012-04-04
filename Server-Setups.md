@@ -1,3 +1,5 @@
+### Nginx
+
 With the "default" php install on nginx, it'll only grab files ending in `.php` and pass them to your FastCGI Server. `tinyissue` and some php-based CMSes append paths to the php file for what I (not being a php developer) assume are good reasons. You'll need to beef up your php config like so:
 
     location ~ ^(.+\.php)(.*)$ {
