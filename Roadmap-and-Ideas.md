@@ -1,5 +1,5 @@
 ## v1.2.1
-* Internalization 
+* Localization
 
 ## Ideas
 * Tags / Categories
