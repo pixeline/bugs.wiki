@@ -1,6 +1,5 @@
-## v1.2 Roadmap
-* Make a issue name / description editable
-* Add more options into the config on overwriting defined options
+## v1.2.1
+* Internalization 
 
 ## Ideas
 * Tags / Categories
