@@ -4,4 +4,5 @@
 ## Ideas
 * Tags / Categories
 * Search
+* Export Issues to CSV
 * Plugin system (using bundles)
