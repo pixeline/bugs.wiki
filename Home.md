@@ -2,9 +2,7 @@ Welcome to the Bugs wiki!
 
 This wiki is very old.
 
-Lot of changes and updates have since long upgraded the pixeline/bugs
-
-For example, it now works under PHP 7 since July 2018
+Lot of changes and updates have since long upgraded the pixeline/bugs.  For example, it now works under PHP 7 since July 2018
 
 
 
