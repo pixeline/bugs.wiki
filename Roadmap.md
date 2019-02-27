@@ -2,7 +2,7 @@ A big step is done since Feb 2019 : auto-updating the system.
 
 Next one will be to developp a responsive template.
 
-Since 2015 the following features have been added:
+Between 2015 and 2019 the following features have been added:
 * Percentage of work done
 * Agenda (numbers of days an issue is planed to last)
 * Personalized labels
