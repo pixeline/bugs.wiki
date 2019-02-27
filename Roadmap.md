@@ -1,4 +1,18 @@
-Next big step will be the auto-updating system.  Hopefully for 2019.
+A big step is done since Feb 2019 : auto-updating the system. 
+
+Next one will be to developp a responsive template.
+
+Since 2015 the following features have been added:
+* Percentage of work done
+* Agenda (numbers of days an issue is planed to last)
+* Personalized labels
+* All page translated in whichever language you want (if you translate some files from english)
+* WYSWYG text editor
+* « Forms and stat » plugin ready
+* Sorting the issues along the desktop
+* Instant labelling
+* Sending email to the issue's responsible
+* Attaching file to issue
 
 
 Alexandre Plennevaux edited this page on 12 Jul 2015, writing : 
