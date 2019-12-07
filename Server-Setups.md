@@ -1,3 +1,17 @@
+## Windows
+- Please first install a PHP/MySQL server ( like WAMP )
+- Then copy all files from here to your computer, keeping the same structure ( tree system for files )
+- call the address http://127.0.0.1/SubDir_whereIs_BUGS/  ( make sure your line ends with the "/" character )
+- follow steps
+
+## Linux or MacOS
+- Copy all files from here to your computer, keeping the same structure ( tree system for files )
+- call the address http://127.0.0.1/SubDir_whereIs_BUGS/  ( make sure your line ends with the "/" character )
+- follow steps
+
+
+
+## The following instructions are from the very first version of this wiki
 ### Nginx
 
 With the "default" php install on nginx, it'll only grab files ending in `.php` and pass them to your FastCGI Server. `tinyissue` and some php-based CMSes append paths to the php file for what I (not being a php developer) assume are good reasons. You'll need to beef up your php config like so:
