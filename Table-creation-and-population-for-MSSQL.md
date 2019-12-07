@@ -1,3 +1,12 @@
+To populate your data base:
+1. Best option:  use the install process
+2. You really want to do it yourself ?   Find all you need in [https://github.com/pixeline/bugs/blob/master/install/MySQL_DB_Schema.sql](https://github.com/pixeline/bugs/blob/master/install/MySQL_DB_Schema.sql)
+
+
+
+The following lines are the as remembrance of the very beginning of BUGS.
+
+
 Use this for creating the tables necessary for running Tiny Issue on a Microsoft SQL Server database.
 
 ```--Create Activity Table
