@@ -1,7 +1,5 @@
 A big step is done since Feb 2019 : auto-updating the system. 
 
-Next one will be to developp a responsive template.
-
 Between 2015 and 2019 the following features have been added:
 * Percentage of work done
 * Agenda (numbers of days an issue is planed to last)
@@ -13,7 +11,8 @@ Between 2015 and 2019 the following features have been added:
 * Instant labelling
 * Sending email to the issue's responsible
 * Attaching file to issue
-
+* Responsive template
+* User can move an issue from project to project ( among project where user is member )
 
 Alexandre Plennevaux edited this page on 12 Jul 2015, writing : 
 
