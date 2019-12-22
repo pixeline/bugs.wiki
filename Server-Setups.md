@@ -12,10 +12,8 @@
 OR
 
 - In terminal, goto /var/www/html
-- Create dir named BUGS
-- Goto BUGS directory
-- Type  " git clone https://github.com/pixeline/bugs/ "
-- Goto your browser and visit the [http://127.0.0.1/BUGS/](http://127.0.0.1/BUGS/) page.
+- Type  " git clone git@github.com:pixeline/bugs.git "
+- Goto your browser and visit the [http://127.0.0.1/BUGS/](http://127.0.0.1/bugs/) page.
 
 ## All
 If you don't want BUGS use the root access to your database, you may need to create the database AND the user BUGS will use BEFORE the install process.  Do to do, proceed as usual thru PhpMyAdmin or whichever database interface you are used with.
