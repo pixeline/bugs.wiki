@@ -1,3 +1,5 @@
+October 2019: responsive template
+
 A big step is done since Feb 2019 : auto-updating the system. 
 
 Between 2015 and 2019 the following features have been added:
