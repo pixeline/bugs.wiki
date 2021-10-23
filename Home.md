@@ -1,6 +1,7 @@
-Welcome to the Bugs wiki!
+Please follow this link to reach the BUGS's wiki : 
 
-Please visit our web page on:  [http://bugs.rcmission.net/](http://bugs.rcmission.net/)
+  [https://rcmission.net/BUGSwiki/](https://rcmission.net/BUGSwiki/pmwiki.php?n=Main.HomePage)
 
-and the wiki site:  [https://rcmission.net/BUGSwiki/](https://rcmission.net/BUGSwiki/pmwiki.php?n=Main.HomePage)
+
+Vous trouverez le wiki de BUGS à l'adresse ci-haut.  Au moment de la rédaction initial, le wiki est en anglais.  Des traductions suivront.
 
